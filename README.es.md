@@ -1,6 +1,6 @@
 [English](README.md) · **Español**
 
-<h1 align="center">Broadcast Appliance Deportes</h1>
+<h1 align="center">OurMatch</h1>
 
 <p align="center">
   <strong>Transmití el partido con marcador, relato y repeticiones.</strong><br>
@@ -14,10 +14,10 @@
 </p>
 
 <p align="center">
-  <img alt="La pantalla de inicio: plantillas, lo guardado y el asistente" src="capturas/inicio.png" width="860">
+  <img alt="Trabajando: lo que ve el público, las escenas abajo y lo propio del oficio a los costados" src="capturas/trabajo.jpg" width="860">
 </p>
 
-El que no pudo ir a la cancha quiere saber tres cosas: quién juega, cómo van y cómo fue ese gol. Deportes pone las
+El que no pudo ir a la cancha quiere saber tres cosas: quién juega, cómo van y cómo fue ese gol. OurMatch pone las
 tres en pantalla, con una sola persona a cargo.
 
 ## Qué podés hacer
@@ -35,6 +35,10 @@ tres en pantalla, con una sola persona a cargo.
 
 ## Arrancá con un partido armado, no con una pantalla vacía
 
+<p align="center">
+  <img alt="La pantalla de inicio: plantillas, lo guardado y el asistente" src="capturas/inicio.jpg" width="860">
+</p>
+
 | Plantilla | Para cuándo |
 |---|---|
 | **Partido** | Marcador, tiempo, relato y repeticiones |
@@ -46,7 +50,7 @@ terminar.
 Cuatro temas cambian todo el aspecto con un clic: Cancha, Polvo de ladrillo, Cancha azul y Estadio de noche.
 
 <p align="center">
-  <img alt="La misma pantalla de inicio con otro tema" src="capturas/temas.png" width="860">
+  <img alt="La misma pantalla de inicio con otro tema" src="capturas/temas.jpg" width="860">
 </p>
 
 ## Probalo
@@ -59,12 +63,12 @@ Necesitás Windows 10 (1809) o posterior de 64 bits, o una Mac con Apple Silicon
 Con los dos repositorios uno al lado del otro:
 
 ```bash
-git clone https://github.com/broadcast-appliance/deportes.git
+git clone https://github.com/broadcast-appliance/ourmatch.git
 git clone https://github.com/blairq/broadcast-appliance.git
 cd broadcast-appliance
-git checkout "$(cat ../deportes/BASE)"
+git checkout "$(cat ../ourmatch/BASE)"
 make deps
-make app VERSION_ARCHIVO=../deportes/version.json BUILD_DIR=build/deportes
+make app VERSION_ARCHIVO=../ourmatch/version.json BUILD_DIR=build/ourmatch
 ```
 
 Estos comandos son para Mac. La
@@ -80,7 +84,7 @@ herramientas hacen falta antes y los pasos para Windows.
 
 ## Cómo está hecho
 
-Deportes es una versión de [Broadcast Appliance](https://github.com/blairq/broadcast-appliance), un estudio
+OurMatch es una versión de [Broadcast Appliance](https://github.com/blairq/broadcast-appliance), un estudio
 libre de producción en vivo. Usa el mismo motor y muestra solo lo que hace falta para este trabajo. Este
 repositorio guarda los ajustes de la versión; el código del programa, y el lugar para avisar de problemas o
 colaborar, es el repositorio principal. Los archivos de acá se generan desde ahí, así que los cambios van allá.

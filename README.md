@@ -1,6 +1,6 @@
 **English** · [Español](README.es.md)
 
-<h1 align="center">Broadcast Appliance Deportes</h1>
+<h1 align="center">OurMatch</h1>
 
 <p align="center">
   <strong>Broadcast the match with a scoreboard, commentary and replays.</strong><br>
@@ -14,11 +14,11 @@
 </p>
 
 <p align="center">
-  <img alt="The start screen: templates, saved work and the assistant" src="capturas/inicio.png" width="860">
+  <img alt="At work: what the audience sees, the scenes below and the tools for the job on the sides" src="capturas/en/trabajo.jpg" width="860">
 </p>
 
 People who could not make it to the ground want to know three things: who is playing, what the score is and what
-that goal looked like. Deportes puts all three on screen, with one person at the controls.
+that goal looked like. OurMatch puts all three on screen, with one person at the controls.
 
 ## What you can do
 
@@ -35,6 +35,10 @@ that goal looked like. Deportes puts all three on screen, with one person at the
 
 ## Start from a match, not from a blank screen
 
+<p align="center">
+  <img alt="The start screen: templates, saved work and the assistant" src="capturas/en/inicio.jpg" width="860">
+</p>
+
 | Template | When to use it |
 |---|---|
 | **Match** | Score, clock, commentary and replays |
@@ -45,7 +49,7 @@ Six steps take you from the cameras to the recording: prepare, commentary, match
 Four themes change the whole look with one click: Pitch, Clay court, Blue court and Stadium at night.
 
 <p align="center">
-  <img alt="The same start screen in another theme" src="capturas/temas.png" width="860">
+  <img alt="The same start screen in another theme" src="capturas/en/temas.jpg" width="860">
 </p>
 
 ## Try it
@@ -58,12 +62,12 @@ You need Windows 10 (1809) or later, 64-bit, or a Mac with Apple Silicon and mac
 With both repositories side by side:
 
 ```bash
-git clone https://github.com/broadcast-appliance/deportes.git
+git clone https://github.com/broadcast-appliance/ourmatch.git
 git clone https://github.com/blairq/broadcast-appliance.git
 cd broadcast-appliance
-git checkout "$(cat ../deportes/BASE)"
+git checkout "$(cat ../ourmatch/BASE)"
 make deps
-make app VERSION_ARCHIVO=../deportes/version.json BUILD_DIR=build/deportes
+make app VERSION_ARCHIVO=../ourmatch/version.json BUILD_DIR=build/ourmatch
 ```
 
 These commands are for a Mac. The
@@ -79,7 +83,7 @@ need first and the steps for Windows.
 
 ## How it is made
 
-Deportes is an edition of [Broadcast Appliance](https://github.com/blairq/broadcast-appliance), a free live
+OurMatch is an edition of [Broadcast Appliance](https://github.com/blairq/broadcast-appliance), a free live
 production studio. It runs on the same engine and shows only what this job needs. This repository holds the
 settings of the edition; the program's code, and the place to report problems or contribute, is the main
 repository. The files here are generated from it, so changes belong there.
