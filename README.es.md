@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img alt="Trabajando: lo que ve el público, las escenas abajo y lo propio del oficio a los costados" src="capturas/trabajo.jpg" width="860">
+  <img alt="La pantalla de inicio: plantillas, lo guardado y el asistente" src="docs/screenshots/es/start.jpg" width="860">
 </p>
 
 El que no pudo ir a la cancha quiere saber tres cosas: quién juega, cómo van y cómo fue ese gol. OurMatch pone las
@@ -33,11 +33,11 @@ tres en pantalla, con una sola persona a cargo.
 - **Pedir lo que necesitás con tus palabras.** «Cargá los equipos y los números de las camisetas», «Armá la
   tabla». El asistente incluido lo hace.
 
-## Arrancá con un partido armado, no con una pantalla vacía
-
 <p align="center">
-  <img alt="La pantalla de inicio: plantillas, lo guardado y el asistente" src="capturas/inicio.jpg" width="860">
+  <img alt="Trabajando: lo que ve el público, las escenas abajo y lo propio del oficio a los costados" src="docs/screenshots/es/work.jpg" width="860">
 </p>
+
+## Arrancá con un partido armado, no con una pantalla vacía
 
 | Plantilla | Para cuándo |
 |---|---|
@@ -50,7 +50,7 @@ terminar.
 Cuatro temas cambian todo el aspecto con un clic: Cancha, Polvo de ladrillo, Cancha azul y Estadio de noche.
 
 <p align="center">
-  <img alt="La misma pantalla de inicio con otro tema" src="capturas/temas.jpg" width="860">
+  <img alt="La misma pantalla de inicio con otro tema" src="docs/screenshots/es/themes.jpg" width="860">
 </p>
 
 ## Probalo

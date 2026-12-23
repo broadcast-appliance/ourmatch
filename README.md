@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img alt="At work: what the audience sees, the scenes below and the tools for the job on the sides" src="capturas/en/trabajo.jpg" width="860">
+  <img alt="The start screen: templates, saved work and the assistant" src="docs/screenshots/en/start.jpg" width="860">
 </p>
 
 People who could not make it to the ground want to know three things: who is playing, what the score is and what
@@ -33,11 +33,11 @@ that goal looked like. OurMatch puts all three on screen, with one person at the
 - **Ask for what you need in plain words.** "Load the teams and the shirt numbers", "Make the league table". The
   built-in assistant does it.
 
-## Start from a match, not from a blank screen
-
 <p align="center">
-  <img alt="The start screen: templates, saved work and the assistant" src="capturas/en/inicio.jpg" width="860">
+  <img alt="At work: what the audience sees, the scenes below and the tools for the job on the sides" src="docs/screenshots/en/work.jpg" width="860">
 </p>
+
+## Start from a match, not from a blank screen
 
 | Template | When to use it |
 |---|---|
@@ -49,7 +49,7 @@ Six steps take you from the cameras to the recording: prepare, commentary, match
 Four themes change the whole look with one click: Pitch, Clay court, Blue court and Stadium at night.
 
 <p align="center">
-  <img alt="The same start screen in another theme" src="capturas/en/temas.jpg" width="860">
+  <img alt="The same start screen in another theme" src="docs/screenshots/en/themes.jpg" width="860">
 </p>
 
 ## Try it
