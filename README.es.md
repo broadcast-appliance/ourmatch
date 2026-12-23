@@ -63,12 +63,12 @@ Necesitás Windows 10 (1809) o posterior de 64 bits, o una Mac con Apple Silicon
 Con los dos repositorios uno al lado del otro:
 
 ```bash
-git clone https://github.com/broadcast-appliance/ourmatch.git
+git clone https://github.com/broadcast-appliance/deportes.git
 git clone https://github.com/blairq/broadcast-appliance.git
 cd broadcast-appliance
-git checkout "$(cat ../ourmatch/BASE)"
+git checkout "$(cat ../deportes/BASE)"
 make deps
-make app VERSION_ARCHIVO=../ourmatch/version.json BUILD_DIR=build/ourmatch
+make app VERSION_ARCHIVO=../deportes/version.json BUILD_DIR=build/deportes
 ```
 
 Estos comandos son para Mac. La
