@@ -4,7 +4,7 @@
 
 <p align="center">
   <strong>Transmití el partido con marcador, relato y repeticiones.</strong><br>
-  Hecho para el club del barrio: una sola persona lleva el marcador, el tiempo y las cámaras.
+  Hecho para el club del barrio: una sola persona lleva el partido, los resultados y la llave de todo el torneo.
 </p>
 
 <p align="center">
@@ -17,21 +17,32 @@
   <img alt="La pantalla de inicio: plantillas, lo guardado y el asistente" src="docs/screenshots/es/start.jpg" width="860">
 </p>
 
-El que no pudo ir a la cancha quiere saber tres cosas: quién juega, cómo van y cómo fue ese gol. OurMatch pone las
-tres en pantalla, con una sola persona a cargo.
+El que no pudo ir a la cancha quiere saber quién juega, cómo van, cómo fue ese gol y con quién sigue en la llave.
+OurMatch pone todo eso en pantalla y en la página del torneo, con una sola persona a cargo.
 
 ## Qué podés hacer
 
-- **Cambiar el marcador con un clic.** Apretás «Gol» en el equipo que lo hizo y el marcador que ve el público
-  cambia. También están el primer tiempo, el entretiempo, el segundo y el final.
+- **Pegar los equipos y tener el torneo armado.** Eliminación, todos contra todos o grupos y después llave: salen los
+  cruces, las horas y las canchas. Si se juega todos los sábados, una fecha por semana.
+- **Llevar el partido con un toque.** «Gol», y cambian el marcador que ve el público, la tabla y la página. Quién lo hizo
+  y las tarjetas, tocando el número.
+- **Pasarle el marcador a otro.** Lee un código con su celular y carga los goles al lado de la cancha. No puede tocar
+  nada más.
+- **Ver el árbol del torneo.** El ganador pasa solo a la ronda siguiente, hasta el campeón. Un clic lo muestra al público.
+- **Cargar o corregir cualquier resultado.** La tabla y la llave se rehacen solas.
+- **Seguir aunque el sábado se complique.** Atrasos, penales, un partido suspendido por lluvia que sigue otro día.
+- **Cuidar a los chicos.** De fábrica el público ve «Nº 9», no el nombre.
+- **Terminar en dos minutos.** Copiás la planilla para la liga, los resultados para el grupo y en qué minuto del video
+  empieza cada partido.
 - **Mostrar de nuevo la jugada.** El botón de repetición está siempre a mano.
 - **Cambiar de cámara tocando lo que ves.** Cada escena es una miniatura.
 - **Sumar relatores que no están en la cancha.** Entran desde el navegador con un enlace, y nivelás sus voces con
   el ambiente.
-- **Llenar el entretiempo.** Música, videos y los carteles de los patrocinadores, listos para salir.
+- **Llenar el entretiempo.** Los carteles de los patrocinadores se turnan solos con el resultado. La música y los videos,
+  listos para salir.
 - **Transmitirlo y guardarlo.** Salís por YouTube o Facebook, y la grabación queda en tu computadora.
-- **Pedir lo que necesitás con tus palabras.** «Cargá los equipos y los números de las camisetas», «Armá la
-  tabla». El asistente incluido lo hace.
+- **Pedir lo que necesitás con tus palabras.** «Cargá los equipos y los números de las camisetas», «Vamos veinte
+  minutos atrasados». El asistente incluido lo hace.
 
 <p align="center">
   <img alt="Trabajando: lo que ve el público, las escenas abajo y lo propio del oficio a los costados" src="docs/screenshots/es/work.jpg" width="860">
@@ -42,10 +53,9 @@ tres en pantalla, con una sola persona a cargo.
 | Plantilla | Para cuándo |
 |---|---|
 | **Partido** | Marcador, tiempo, relato y repeticiones |
-| **Torneo** | Varios partidos y tabla de posiciones |
+| **Torneo** | Varios partidos, resultados, tabla y llave |
 
-Seis pasos te llevan desde las cámaras hasta la grabación: preparar, relato, partido, marcador, entretiempo y
-terminar.
+Siete pasos dejan todo listo: equipos, cámaras, si juegan menores, relato, entretiempo, página y terminar.
 
 Cuatro temas cambian todo el aspecto con un clic: Cancha, Polvo de ladrillo, Cancha azul y Estadio de noche.
 

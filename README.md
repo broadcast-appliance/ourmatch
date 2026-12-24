@@ -4,7 +4,7 @@
 
 <p align="center">
   <strong>Broadcast the match with a scoreboard, commentary and replays.</strong><br>
-  Made for the neighborhood club: one person can run the score, the clock and the cameras.
+  Made for the neighborhood club: one person runs the match, the results and the bracket for the whole tournament.
 </p>
 
 <p align="center">
@@ -17,21 +17,33 @@
   <img alt="The start screen: templates, saved work and the assistant" src="docs/screenshots/en/start.jpg" width="860">
 </p>
 
-People who could not make it to the ground want to know three things: who is playing, what the score is and what
-that goal looked like. OurMatch puts all three on screen, with one person at the controls.
+People who could not make it to the ground want to know who is playing, what the score is, what that goal looked like
+and who comes next in the bracket. OurMatch puts all of it on screen and on the tournament page, with one person at the
+controls.
 
 ## What you can do
 
-- **Change the score with one click.** Press "Goal" for the team that scored and the scoreboard on screen
-  changes with it. First half, half-time, second half and full time are there too.
+- **Paste the teams and get the tournament built.** Knockout, everyone plays everyone, or groups and then knockout: you
+  get the pairings, the times and the fields. If you play every Saturday, one round per week.
+- **Run the match with one tap.** "Goal", and the score on screen, the table and the page all change. Who scored, and the
+  cards, by tapping the number.
+- **Hand the scoreboard to someone else.** They scan a code with their phone and enter the goals next to the field. They
+  cannot touch anything else.
+- **See the tournament tree.** The winner moves to the next round alone, up to the champion. One click shows it to the
+  audience.
+- **Enter or correct any result.** The table and the bracket redo themselves.
+- **Keep going when Saturday gets messy.** Delays, penalties, a match called off by rain that resumes another day.
+- **Look after the kids.** Out of the box the audience sees "No. 9", not the name.
+- **Finish in two minutes.** Copy the match report for the league, the results for the group and the minute of the video
+  where each match starts.
 - **Show the play again.** The replay button is always at hand.
 - **Switch cameras by clicking what you see.** Every scene is a thumbnail.
 - **Add commentators who are not at the ground.** They join from their browser with a link, and you balance their
   voices with the crowd.
-- **Fill half-time.** Music, videos and the sponsors' signs, ready to go.
+- **Fill halftime.** The sponsors' boards take turns with the score by themselves. Music and videos, ready to go.
 - **Stream it and keep it.** Go out to YouTube or Facebook and save the recording on your computer.
-- **Ask for what you need in plain words.** "Load the teams and the shirt numbers", "Make the league table". The
-  built-in assistant does it.
+- **Ask for what you need in plain words.** "Load the teams and the shirt numbers", "We are twenty minutes
+  late". The built-in assistant does it.
 
 <p align="center">
   <img alt="At work: what the audience sees, the scenes below and the tools for the job on the sides" src="docs/screenshots/en/work.jpg" width="860">
@@ -42,11 +54,11 @@ that goal looked like. OurMatch puts all three on screen, with one person at the
 | Template | When to use it |
 |---|---|
 | **Match** | Score, clock, commentary and replays |
-| **Tournament** | Several matches and a league table |
+| **Tournament** | Several matches, results, table and bracket |
 
-Six steps take you from the cameras to the recording: prepare, commentary, match, scoreboard, half-time, finish.
+Seven steps get everything ready: teams, cameras, if minors are playing, commentary, halftime, page and finish.
 
-Four themes change the whole look with one click: Pitch, Clay court, Blue court and Stadium at night.
+Four themes change the whole look with one click: Field, Clay court, Blue court and Stadium at night.
 
 <p align="center">
   <img alt="The same start screen in another theme" src="docs/screenshots/en/themes.jpg" width="860">
